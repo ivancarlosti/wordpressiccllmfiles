@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  * Plugin Name:       ICC.gg LLM Files Generator
  * Plugin URI:        https://github.com/ivancarlosti/wordpressiccllmfiles
  * Description:       Generates and serves llms.txt and llms-full.txt files for AI agents, with optional AI-assisted content generation and automatic updates.
- * Version:           2.2.0
+ * Version:           2.2.1
  * Requires at least: 5.0
  * Requires PHP:      8.2
  * Author:            ivancarlosti
@@ -272,7 +272,7 @@ class ICC_GG_LLM_Files_Generator {
 	 *
 	 * @var string
 	 */
-	const VERSION = '2.2.0';
+	const VERSION = '2.2.1';
 
 	/**
 	 * Plugin settings.

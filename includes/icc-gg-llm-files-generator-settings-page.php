@@ -222,7 +222,7 @@ class ICC_GG_LLM_Files_Generator_Settings_Page {
 				'description' => __( 'The OpenAI-compatible chat completions endpoint URL. Leave empty to disable AI-assisted generation.', 'icc-gg-llm-files-generator' ),
 				'example'     => array(
 					'OpenAI'   => 'https://api.openai.com/v1/chat/completions',
-					'DeepSeek' => 'https://api.deepseek.com/v1/chat/completions',
+					'DeepSeek' => 'https://api.deepseek.com/chat/completions',
 				),
 				'type'        => 'text',
 				'section'     => 'ai_settings',

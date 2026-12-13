@@ -86,7 +86,7 @@ The plugin generates `/llms.txt` and `/llms-full.txt` from your live site data a
 
 To enable AI-assisted generation:
 
-1. On the settings page, enter your AI API URL (e.g., OpenAI: `https://api.openai.com/v1/chat/completions`, DeepSeek: `https://api.deepseek.com/v1/chat/completions`).
+1. On the settings page, enter your AI API URL (e.g., OpenAI: `https://api.openai.com/v1/chat/completions`, DeepSeek: `https://api.deepseek.com/chat/completions`).
 2. Enter your API Key.
 3. Enter the Model name (e.g., OpenAI: `gpt-4o-mini`, DeepSeek: `deepseek-flash`).
 4. Click **Save Changes**, then **Force Generate/Update Files**.

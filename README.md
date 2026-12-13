@@ -156,6 +156,12 @@ No. The plugin always generates the files from your live site data. The AI API i
 
 The generated content is stored in WordPress options, not on the filesystem. This makes the plugin compatible with any host, including managed WordPress platforms.
 
+### The files return a 404. What should I check?
+
+1. On the settings page, confirm **Enable llms.txt** and **Enable llms-full.txt** are checked and that files have been generated (the **Last updated** line shows a timestamp).
+2. Update to the latest plugin version. The files are now served on `parse_request`, so delivery no longer depends on the stored rewrite rules. On older versions, deactivating and reactivating the plugin once refreshes the rules.
+3. Clear any page cache or CDN cache. A 404 for `/llms.txt` may have been cached from before the files were generated.
+
 ### How do the two files differ?
 
 `/llms.txt` is a concise index of your content, while `/llms-full.txt` contains the full Markdown content of every published, public page, post, and custom post type.

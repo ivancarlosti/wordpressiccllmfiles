@@ -370,6 +370,7 @@ class ICC_GG_LLM_Files_Generator {
 		$router = new ICC_GG_LLM_Files_Generator_Router( self::instance()->get_settings() );
 		$router->register_rewrite_rules();
 		flush_rewrite_rules();
+		update_option( ICC_GG_LLM_Files_Generator_Router::REWRITE_VERSION_OPTION, self::VERSION, false );
 	}
 
 	/**
@@ -380,6 +381,7 @@ class ICC_GG_LLM_Files_Generator {
 	public static function deactivation() {
 		wp_clear_scheduled_hook( 'icc_gg_llm_files_generator_deferred_generation' );
 		delete_transient( 'icc-gg-llm-files-generator-generating' );
+		delete_option( ICC_GG_LLM_Files_Generator_Router::REWRITE_VERSION_OPTION );
 		flush_rewrite_rules();
 	}
 

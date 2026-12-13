@@ -55,6 +55,15 @@ filters stay inert for left-to-right locales.
 php tests/check-i18n-bootstrap.php
 ```
 
+`tests/check-router.php` stubs the WordPress API used by the router and verifies the delivery
+wiring: the rewrite rules are registered while `init` is still running (not from a same-priority
+callback that would never fire), `/llms.txt` and `/llms-full.txt` are detected from the request path
+even when the stored rules are stale, and disabled files still return a 404.
+
+```bash
+php tests/check-router.php
+```
+
 See [`docs/i18n.md`](i18n.md) for the locale table, the RTL behaviour and the full update workflow.
 
 ## Release ZIP check

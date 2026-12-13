@@ -88,7 +88,7 @@ To enable AI-assisted generation:
 
 1. On the settings page, enter your AI API URL (e.g., OpenAI: `https://api.openai.com/v1/chat/completions`, DeepSeek: `https://api.deepseek.com/v1/chat/completions`).
 2. Enter your API Key.
-3. Enter the Model name (e.g., OpenAI: `gpt-4o-mini`, DeepSeek: `deepseek-v4-flash`).
+3. Enter the Model name (e.g., OpenAI: `gpt-4o-mini`, DeepSeek: `deepseek-flash`).
 4. Click **Save Changes**, then **Force Generate/Update Files**.
 
 If you do not configure an AI API, the plugin generates the files using deterministic site data automatically.
@@ -108,7 +108,7 @@ If you do not configure an AI API, the plugin generates the files using determin
 |---|---|
 | **AI API URL** | The OpenAI-compatible chat completions endpoint URL. Leave empty to disable AI-assisted generation |
 | **API Key** | The API key used to authenticate with the AI API. Stored in the WordPress options table |
-| **Model** | The AI model name used for chat completions (e.g., `gpt-4o-mini`, `deepseek-v4-flash`) |
+| **Model** | The AI model name used for chat completions (e.g., `gpt-4o-mini`, `deepseek-flash`) |
 
 ## What is llms.txt?
 

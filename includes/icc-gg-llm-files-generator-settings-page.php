@@ -238,7 +238,7 @@ class ICC_GG_LLM_Files_Generator_Settings_Page {
 				'description' => __( 'The AI model name used for chat completions.', 'icc-gg-llm-files-generator' ),
 				'example'     => array(
 					'OpenAI'   => 'gpt-4o-mini',
-					'DeepSeek' => 'deepseek-v4-flash',
+					'DeepSeek' => 'deepseek-flash',
 				),
 				'type'        => 'text',
 				'section'     => 'ai_settings',
